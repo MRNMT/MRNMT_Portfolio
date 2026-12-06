@@ -1,53 +1,64 @@
-import React from 'react';
+import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import PropTypes from 'prop-types';
 
 const ProjectModal = ({ isOpen, onClose, project }) => {
-  if (!isOpen || !project) return null;
+  // Close on Escape and stop the page behind from scrolling while open
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    document.addEventListener('keydown', onKey);
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [isOpen, onClose]);
 
   return (
     <AnimatePresence>
-      {isOpen && (
-        <>
+      {isOpen && project && (
+        // The flex overlay does the centring, so Framer Motion's transform
+        // (scale/y) can't knock the dialog out of position.
+        <motion.div
+          className="modal-overlay"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            backgroundColor: 'rgba(0, 0, 0, 0.6)',
+            zIndex: 1000,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: '1rem',
+          }}
+        >
           <motion.div
-            className="modal-overlay"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={onClose}
-            style={{
-              position: 'fixed',
-              top: 0,
-              left: 0,
-              right: 0,
-              bottom: 0,
-              backgroundColor: 'rgba(0, 0, 0, 0.5)',
-              zIndex: 1000,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: '20px',
-            }}
-          />
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8, y: 50 }}
+            role="dialog"
+            aria-modal="true"
+            aria-label={project.title}
+            onClick={(e) => e.stopPropagation()}
+            initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.8, y: 50 }}
+            exit={{ opacity: 0, scale: 0.9, y: 30 }}
             transition={{ type: 'spring', stiffness: 300, damping: 30 }}
             className="modal-content"
             style={{
-              position: 'fixed',
-              top: '50%',
-              left: '50%',
-              transform: 'translate(-50%, -50%)',
               background: 'var(--card-bg, #1a1a1a)',
               color: 'var(--text-primary, #fff)',
               padding: '2rem',
               borderRadius: '10px',
               maxWidth: '600px',
-              width: '90%',
-              maxHeight: '80vh',
+              width: '100%',
+              maxHeight: '85vh',
               overflowY: 'auto',
-              zIndex: 1001,
               boxShadow: '0 10px 25px rgba(0, 0, 0, 0.5)',
             }}
           >
@@ -55,6 +66,7 @@ const ProjectModal = ({ isOpen, onClose, project }) => {
               <h2 style={{ margin: 0, color: 'var(--accent, #00d4ff)' }}>{project.title}</h2>
               <button
                 onClick={onClose}
+                aria-label="Close"
                 style={{
                   background: 'none',
                   border: 'none',
@@ -135,10 +147,23 @@ const ProjectModal = ({ isOpen, onClose, project }) => {
               )}
             </div>
           </motion.div>
-        </>
+        </motion.div>
       )}
     </AnimatePresence>
   );
+};
+
+ProjectModal.propTypes = {
+  isOpen: PropTypes.bool.isRequired,
+  onClose: PropTypes.func.isRequired,
+  project: PropTypes.shape({
+    title: PropTypes.string,
+    image: PropTypes.string,
+    description: PropTypes.string,
+    techStack: PropTypes.arrayOf(PropTypes.string),
+    liveLink: PropTypes.string,
+    githubLink: PropTypes.string,
+  }),
 };
 
 export default ProjectModal;

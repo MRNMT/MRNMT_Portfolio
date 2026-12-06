@@ -185,7 +185,6 @@ const Projects = () => {
 
   const closeModal = () => {
     setIsModalOpen(false);
-    setSelectedProject(null);
   };
 
   return (
