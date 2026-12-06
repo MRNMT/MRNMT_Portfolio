@@ -24,6 +24,7 @@ const Projects = () => {
     {
       id: 1,
       title: 'Task Tracker',
+      summary: 'To-do app with add, edit, delete and complete.',
       description: 'A simple and efficient task tracking app for managing your to-dos with add, edit, delete, and mark complete features.',
       image: placeholderImage('Task Tracker'),
       techStack: ['React', 'Vite', 'JavaScript', 'CSS'],
@@ -32,6 +33,7 @@ const Projects = () => {
     {
       id: 2,
       title: 'Converter Hub',
+      summary: 'Number converter for binary, decimal, hex and more.',
       description: 'Multi-purpose number converter supporting binary, decimal, hexadecimal, and more conversions with a clean UI.',
       image: placeholderImage('Converter Hub'),
       techStack: ['React', 'Vite', 'JavaScript'],
@@ -41,6 +43,7 @@ const Projects = () => {
     {
       id: 3,
       title: 'Workshop Display',
+      summary: 'Workshop objects with filtering, search and management.',
       description: 'Dynamic display and management of workshop objects with filtering, searching, and interactive features.',
       image: placeholderImage('Workshop Display'),
       techStack: ['React', 'Vite', 'JavaScript', 'CSS'],
@@ -49,6 +52,7 @@ const Projects = () => {
     {
       id: 19,
       title: 'AgentMrNMT - AI Forex Trading Dashboard',
+      summary: 'Live AI forex signals on web and Android, refreshed every 30 minutes.',
       description: 'A live AI signal dashboard (web app plus Android app) that refreshes trading signals every 30 minutes during market hours, with a 7-day free-trial sign-up.',
       image: placeholderImage('AgentMrNMT'),
       techStack: ['Web App', 'Android', 'AI Signals', 'Vercel'],
@@ -66,6 +70,7 @@ const Projects = () => {
     {
       id: 4,
       title: 'Collaborative Code Review Platform',
+      summary: 'Platform for teams to review code together.',
       description: 'A platform for teams to collaborate on reviewing code.',
       image: placeholderImage('Collaborative Code Review Platform'),
       techStack: ['TypeScript'],
@@ -74,6 +79,7 @@ const Projects = () => {
     {
       id: 5,
       title: 'Async Weather & News Dashboard',
+      summary: 'Async weather and news dashboard in TypeScript.',
       description: 'A dashboard that asynchronously fetches and displays weather and news data.',
       image: placeholderImage('Async Weather & News Dashboard'),
       techStack: ['TypeScript', 'REST APIs'],
@@ -123,6 +129,7 @@ const Projects = () => {
     {
       id: 11,
       title: 'React Native UI Challenge',
+      summary: 'Mobile UI build exploring React Native layouts.',
       description: 'A mobile UI build exploring layout and component design in React Native.',
       image: placeholderImage('React Native UI Challenge'),
       techStack: ['React Native', 'TypeScript'],
@@ -139,6 +146,7 @@ const Projects = () => {
     {
       id: 13,
       title: 'Library Management System',
+      summary: 'Library database design built on PostgreSQL.',
       description: 'A library management database design built on PostgreSQL.',
       image: placeholderImage('Library Management System'),
       techStack: ['PostgreSQL', 'SQL'],
@@ -147,6 +155,7 @@ const Projects = () => {
     {
       id: 14,
       title: 'World Cup Database',
+      summary: 'PostgreSQL database of World Cup games and teams.',
       description: 'A relational PostgreSQL database of World Cup games and teams, with scripts to insert and query the data.',
       image: placeholderImage('World Cup Database'),
       techStack: ['PostgreSQL', 'Bash'],
@@ -155,6 +164,7 @@ const Projects = () => {
     {
       id: 15,
       title: 'Salon Appointment Scheduler',
+      summary: 'Command-line salon booking system on PostgreSQL.',
       description: 'A command-line salon booking system backed by PostgreSQL.',
       image: placeholderImage('Salon Appointment Scheduler'),
       techStack: ['PostgreSQL', 'Bash'],
