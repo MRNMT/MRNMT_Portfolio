@@ -33,11 +33,11 @@ const About = () => {
                 A passionate full-stack engineer with experience in building scalable web applications and seamless user experiences. Skilled in JavaScript, React, Node.js, Python, and more, I enjoy crafting efficient and elegant solutions to complex problems. Transforming pixelated, bite-sized components into seamless digital UI/UX.
               </p>
               <p>
-                Currently pursuing Computer Science at Tshwane University of Technology, I have gained hands-on experience through internships, hackathons, and personal projects. I believe in writing clean, maintainable code and staying up-to-date with the latest technologies and best practices.
+                A graduate with a Diploma in Computer Science from Tshwane University of Technology (TUT), I have gained hands-on experience through internships, hackathons, and personal projects. I believe in writing clean, maintainable code and staying up-to-date with the latest technologies and best practices.
               </p>
               <div className="about-stats">
                 <div className="stat">
-                  <span className="stat-number">3+</span>
+                  <span className="stat-number">19</span>
                   <span className="stat-label">Projects Completed</span>
                 </div>
                 <div className="stat">
@@ -62,72 +62,76 @@ const About = () => {
             <div className="experience-timeline">
               <div className="experience-item">
                 <div className="experience-header">
-                  <h4>Full-Stack Developer Trainee & Intern</h4>
-                  <span className="company">CodeTribe Academy / mLab</span>
-                  <span className="period">2025 - 2026</span>
+                  <h4>Intern</h4>
+                  <span className="company">ICEP</span>
+                  <span className="period">Feb 2026 - Jul 2026</span>
                 </div>
-                <p className="experience-description">Completing intensive full-stack development training at CodeTribe Academy, focusing on modern web technologies and software development best practices, followed by an internship at mLab starting July 1, 2025, contributing to innovative tech projects and gaining practical experience in software development until March 31, 2026.</p>
+                <p className="experience-description">Internship in Emalahleni building full-stack solutions that improve community access and institutional efficiency.</p>
                 <ul className="achievements">
-                  <li>Developed responsive web applications using HTML, CSS, and JavaScript</li>
-                  <li>Built full-stack applications with React, Node.js, and MongoDB</li>
-                  <li>Implemented RESTful APIs and database integration</li>
-                  <li>Created responsive designs with modern CSS frameworks</li>
-                  <li>Collaborated on team projects using Git and Agile methodologies</li>
+                  <li>Developed full-stack solutions using React, Node.js, Express and PostgreSQL</li>
+                  <li>Built responsive UIs and REST APIs</li>
+                  <li>Collaborated with stakeholders within Agile workflows</li>
+                  <li>Delivered scalable, database-driven IT solutions</li>
                 </ul>
               </div>
               <div className="experience-item">
                 <div className="experience-header">
-                  <h4>Second Place Winner</h4>
-                  <span className="company">LVH 2025 Hackathon</span>
-                  <span className="period">2025</span>
+                  <h4>Full-Stack Developer Trainee</h4>
+                  <span className="company">CodeTribe Academy / mLab</span>
+                  <span className="period">Jun 2025 - Jan 2026</span>
                 </div>
-                <p className="experience-description">Won second place in the LVH 2025 Hackathon (Limpopo Varsity Hackathon), which was my third hackathon participation, as a Computer Science student at Tshwane University of Technology. Demonstrated advanced skills in collaborative coding, problem-solving, and innovation under time constraints.</p>
+                <p className="experience-description">Intensive full-stack development training in Polokwane, building web and mobile applications with modern technologies and software development best practices.</p>
                 <ul className="achievements">
-                  <li>Led a team to develop innovative solutions for given challenges</li>
-                  <li>Applied advanced programming skills in a competitive hackathon environment</li>
-                  <li>Demonstrated ability to work under pressure and meet deadlines</li>
-                  <li>Learned from peers and mentors in a fast-paced setting</li>
-                  <li>Achieved second place recognition for project excellence</li>
+                  <li>Developed full-stack applications using React, Node.js, Express and PostgreSQL</li>
+                  <li>Built responsive UIs and REST APIs within Agile delivery teams</li>
+                  <li>Used Git and GitHub for version control and peer code reviews</li>
+                </ul>
+              </div>
+              <div className="experience-item">
+                <div className="experience-header">
+                  <h4>2nd Place</h4>
+                  <span className="company">Limpopo Varsity Hackathon (LVH)</span>
+                  <span className="period">Oct 2025</span>
+                </div>
+                <p className="experience-description">Won second place at the Limpopo Varsity Hackathon in Polokwane with a pesticide-control app.</p>
+                <ul className="achievements">
+                  <li>Built a pesticide-control app using TensorFlow, React + Redux and Firebase</li>
+                  <li>Worked in a team under tight time constraints</li>
+                  <li>Presented the solution to judges</li>
                 </ul>
               </div>
               <div className="experience-item">
                 <div className="experience-header">
                   <h4>Hacker</h4>
-                  <span className="company">Telkom 10x Hackathon Polokwane</span>
-                  <span className="period">2025</span>
+                  <span className="company">Telkom 10x Hackathon</span>
+                  <span className="period">Sep 2025</span>
                 </div>
-                <p className="experience-description">Participated as a hacker in the Telkom 10x Hackathon held in Polokwane, showcasing skills in rapid prototyping and innovative problem-solving in a competitive environment.</p>
+                <p className="experience-description">Competed in the Telkom 10x Hackathon in Polokwane.</p>
                 <ul className="achievements">
-                  <li>Developed innovative solutions for given challenges</li>
-                  <li>Applied programming skills in a competitive hackathon environment</li>
-                  <li>Demonstrated ability to work under pressure and meet deadlines</li>
-                  <li>Collaborated with team members on project development</li>
-                  <li>Learned from peers and mentors in a fast-paced setting</li>
+                  <li>Built MediClinic, a database system to prevent duplicate prescriptions and improve patient safety</li>
                 </ul>
               </div>
               <div className="experience-item">
                 <div className="experience-header">
                   <h4>Technical Support Specialist</h4>
-                  <span className="company">NEC XON Retail Solution</span>
-                  <span className="period">2022</span>
+                  <span className="company">NEC XON</span>
+                  <span className="period">Dec 2022 (1 mo.)</span>
                 </div>
-                <p className="experience-description">Specialized in the installation and maintenance of retail technology solutions at NEC XON Retail Solution. Gained hands-on experience with hardware infrastructure deployments.</p>
+                <p className="experience-description">Installed and maintained retail technology solutions in Midrand, including rails, ESL tags and supporting infrastructure.</p>
                 <ul className="achievements">
-                  <li>Installing of rails, ESL tags and infrastructure</li>
+                  <li>Installed and maintained rails, ESL tags and supporting infrastructure</li>
+                  <li>Supported POS systems, led deployments and resolved technical issues</li>
                 </ul>
               </div>
               <div className="experience-item">
                 <div className="experience-header">
                   <h4>Participant</h4>
-                  <span className="company">TVH 22 Hackathon</span>
-                  <span className="period">2022</span>
+                  <span className="company">Tshwane Varsity Hackathon (TVH)</span>
+                  <span className="period">Nov 2022</span>
                 </div>
-                <p className="experience-description">Participated in the TVH 22 Hackathon as a first-year Computer Science student at Tshwane University of Technology, gaining valuable experience in collaborative coding and problem-solving under time constraints.</p>
+                <p className="experience-description">First hackathon, as a first-year Computer Science student at Tshwane University of Technology.</p>
                 <ul className="achievements">
-                  <li>Collaborated with a team to develop innovative solutions for given challenges</li>
-                  <li>Applied programming skills in a competitive hackathon environment</li>
-                  <li>Demonstrated ability to work under pressure and meet deadlines</li>
-                  <li>Learned from peers and mentors in a fast-paced setting</li>
+                  <li>Developed an early disease-detection system using patient medical records and consultation data from app users</li>
                 </ul>
               </div>
             </div>
@@ -405,7 +409,7 @@ const About = () => {
         </div>
 
         <div className="about-cta">
-          <a href="/resume.pdf" download className="btn btn-primary btn-large">Download Resume</a>
+          <a href="/assets/resume.pdf" download className="btn btn-primary btn-large">Download Resume</a>
           <button className="btn btn-outline btn-large">Get In Touch</button>
         </div>
       </section>

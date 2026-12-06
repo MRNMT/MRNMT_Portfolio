@@ -12,7 +12,7 @@
 A passionate full-stack engineer with experience in building scalable web applications and seamless user experiences. Skilled in JavaScript, React, Node.js, Python, and more, I enjoy crafting efficient and elegant solutions to complex problems. Transforming pixelated, bite-sized components into seamless digital UI/UX.
 
 ## Education
-- **Tshwane University of Technology** - Computer Science (2022 - Present)
+- **Tshwane University of Technology** - Diploma in Computer Science (Jan 2022 - Jul 2026), Class Representative
 
 ## Professional Experience
 
@@ -129,6 +129,7 @@ Participated in the TVH 22 Hackathon as a first-year Computer Science student at
 - SQL / NoSQL Databases
 
 ## Projects
+- **AgentMrNMT - AI Forex Trading Dashboard:** Live AI signal dashboard (web + Android), signals refreshed every 30 minutes. (https://agent-mr-nmt.vercel.app)
 - **Task Tracker:** A simple and efficient task tracking app for managing your to-dos. (https://task-4-4-starter-tan.vercel.app/)
 - **Converter Hub:** Multi-purpose number converter for binary, decimal, and more. (https://converter-hub-one.vercel.app/)
 - **Workshop Display:** Displays and manages workshop objects dynamically. (https://workshop-object-display-lac.vercel.app/)

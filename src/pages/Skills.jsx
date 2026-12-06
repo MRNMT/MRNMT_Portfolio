@@ -1,6 +1,5 @@
 import { useRef } from 'react';
 import { useIntersectionObserver } from '../utils/animations';
-import { motion } from 'framer-motion';
 
 const Skills = () => {
   const sectionRef = useRef();
@@ -11,12 +10,12 @@ const Skills = () => {
     }
   });
 
-  const skills = [
-    { name: 'JavaScript / TypeScript', level: 90 },
-    { name: 'React / Next.js', level: 85 },
-    { name: 'Node.js / Express', level: 80 },
-    { name: 'Python / Django', level: 75 },
-    { name: 'SQL / NoSQL Databases', level: 85 },
+  const skillCategories = [
+    { category: 'Frontend', skills: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'React', 'Next.js', 'React Native'] },
+    { category: 'Backend', skills: ['Node.js', 'Express', 'Python', 'Java', 'C/C++'] },
+    { category: 'Databases', skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL', 'PL/SQL'] },
+    { category: 'Architecture & Tools', skills: ['MVC/MVVM', 'REST APIs', 'Git', 'GitHub', 'Postman', 'Linux', 'Agile/Scrum'] },
+    { category: 'Specialized', skills: ['TensorFlow (AI/ML)', 'Firebase', 'Redux', 'Cybersecurity', 'POS Systems', 'Figma (UI/UX)', 'Clean Code'] }
   ];
 
   return (
@@ -24,24 +23,13 @@ const Skills = () => {
       <section ref={sectionRef} className="section" id="skills">
         <h2>Skills</h2>
         <div className="skills-grid">
-          {skills.map((skill, index) => (
-            <div key={index} className="skill-item" style={{ marginBottom: '2rem' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
-                <span style={{ color: 'var(--text-primary, #fff)' }}>{skill.name}</span>
-                <span style={{ color: 'var(--accent, #00d4ff)' }}>{skill.level}%</span>
-              </div>
-              <div className="skill-bar" style={{ background: 'var(--bg-secondary, #2a2a2a)', height: '10px', borderRadius: '5px', overflow: 'hidden', boxShadow: '0 2px 4px rgba(0,0,0,0.1)' }}>
-                <motion.div
-                  className="skill-progress"
-                  initial={{ width: 0 }}
-                  whileInView={{ width: `${skill.level}%` }}
-                  transition={{ duration: 1.5, ease: 'easeOut' }}
-                  style={{
-                    height: '100%',
-                    background: 'var(--accent)',
-                    borderRadius: '5px',
-                  }}
-                />
+          {skillCategories.map((category) => (
+            <div key={category.category} className="skill-category">
+              <h4>{category.category}</h4>
+              <div className="skill-tags">
+                {category.skills.map((skill) => (
+                  <span key={skill} className="skill-tag">{skill}</span>
+                ))}
               </div>
             </div>
           ))}

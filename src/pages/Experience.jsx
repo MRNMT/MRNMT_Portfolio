@@ -56,201 +56,173 @@ const Experience = () => {
 
   const experiences = [
     {
-      company: 'CodeTribe Academy / mLab',
-      role: 'Full-Stack Developer Trainee & Intern',
-      year: '2025 - 2026',
-      type: 'current',
-      description: 'Completing intensive full-stack development training at CodeTribe Academy, focusing on modern web technologies and software development best practices, followed by an internship at mLab starting July 1, 2025.',
+      company: 'ICEP',
+      role: 'Intern',
+      year: 'Feb 2026 - Jul 2026',
+      type: 'experience',
+      description: 'Internship in Emalahleni building full-stack solutions that improve community access and institutional efficiency.',
       responsibilities: [
-        'Developing responsive web applications using HTML, CSS, and JavaScript',
-        'Building full-stack applications with React, Node.js, and MongoDB',
-        'Implementing RESTful APIs and database integration',
-        'Collaborating on team projects using Git and Agile methodologies',
-        'Learning industry best practices and modern development tools'
+        'Developed full-stack solutions using React, Node.js, Express and PostgreSQL',
+        'Built responsive UIs and REST APIs',
+        'Collaborated with stakeholders within Agile workflows',
+        'Delivered scalable, database-driven IT solutions'
       ],
       skills: [
-        'React.js, Node.js, Express.js',
-        'MongoDB, Firebase, RESTful APIs',
-        'HTML5, CSS3, JavaScript (ES6+)',
-        'Git, GitHub, Agile Development',
-        'Responsive Design, UI/UX Principles'
+        'React, Node.js, Express',
+        'PostgreSQL',
+        'REST APIs',
+        'Agile/Scrum'
+      ],
+      achievements: [
+        'Delivered database-driven solutions for community and institutional use'
+      ],
+      references: [
+        {
+          name: 'Gustav Mamosadi (ICEP Facilitator)',
+          contact: '072 282 6821'
+        }
+      ]
+    },
+    {
+      company: 'CodeTribe Academy / mLab',
+      role: 'Full-Stack Developer Trainee',
+      year: 'Jun 2025 - Jan 2026',
+      type: 'experience',
+      description: 'Intensive full-stack development training in Polokwane, building web and mobile applications with modern technologies and software development best practices.',
+      responsibilities: [
+        'Developed full-stack applications using React, Node.js, Express and PostgreSQL',
+        'Built responsive UIs and REST APIs within Agile delivery teams',
+        'Used Git and GitHub for version control and peer code reviews'
+      ],
+      skills: [
+        'React, Node.js, Express',
+        'PostgreSQL',
+        'REST APIs',
+        'Git, GitHub, Agile'
       ],
       achievements: [
         'Built multiple full-stack applications',
-        'Contributed to team projects and code reviews',
-        'Gained hands-on experience with modern tech stack'
-      ]
-    },
-    {
-      company: 'LVH 2025 Hackathon',
-      role: 'Second Place Winner',
-      year: '2025',
-      type: 'achievement',
-      description: 'Won second place in the LVH 2025 Hackathon (Limpopo Varsity Hackathon), demonstrating advanced skills in collaborative coding, problem-solving, and innovation under time constraints.',
-      responsibilities: [
-        'Led a team to develop innovative solutions for given challenges',
-        'Applied advanced programming skills in a competitive environment',
-        'Demonstrated ability to work under pressure and meet deadlines',
-        'Collaborated effectively with team members',
-        'Presented project to judges and audience'
-      ],
-      skills: [
-        'Problem-solving and critical thinking',
-        'Team leadership and communication',
-        'Rapid prototyping and innovation',
-        'Programming languages (JavaScript, Python)',
-        'Project presentation and pitching'
-      ],
-      achievements: [
-        'Second place winner out of multiple teams',
-        'Successfully delivered project within 48-hour timeframe',
-        'Demonstrated strong technical and soft skills'
-      ]
-    },
-    {
-      company: 'Telkom 10x Hackathon Polokwane',
-      role: 'Hacker',
-      year: '2025',
-      type: 'experience',
-      description: 'Participated as a hacker in the Telkom 10x Hackathon held in Polokwane, showcasing skills in rapid prototyping and innovative problem-solving in a competitive environment.',
-      responsibilities: [
-        'Developed innovative solutions for given challenges',
-        'Applied programming skills in a competitive hackathon environment',
-        'Collaborated with team members on project development',
-        'Demonstrated ability to work under pressure and meet deadlines',
-        'Learned from peers and mentors in a fast-paced setting'
-      ],
-      skills: [
-        'Problem-solving and critical thinking',
-        'Team collaboration and communication',
-        'Programming languages (JavaScript, Python)',
-        'Time management and project planning',
-        'Innovation and rapid prototyping'
-      ],
-      achievements: [
-        'Successfully completed hackathon project',
-        'Gained experience in competitive programming environment',
-        'Networked with industry professionals'
-      ]
-    },
-    {
-      company: 'NEC XON Retail Solution',
-      role: 'Technical Support Specialist',
-      year: '2022',
-      type: 'experience',
-      description: 'Specialized in the installation and maintenance of retail technology solutions, including rails, ESL tags, and supporting infrastructure.',
-      responsibilities: [
-        'Installing of rails, ESL tags and infrastructure'
-      ],
-      skills: [
-        'ESL Tags Installation',
-        'Infrastructure Deployment',
-        'Hardware installation and configuration'
-      ],
-      achievements: [
-        'Successfully completed installation projects'
+        'Improved UX within Agile delivery teams'
       ],
       references: [
-        { name: 'Joel Phatlane', contact: '078 389 3087' },
-        { name: 'Nico Botha', contact: '072 255 3393' }
+        {
+          name: 'Mahlatse Serathi (Trainee Software Developer, mLab/CodeTribe)',
+          contact: '067 648 2868'
+        }
       ]
     },
     {
-      company: 'TVH 22 Hackathon',
-      role: 'Participant',
-      year: '2022',
-      type: 'experience',
-      description: 'Participated in the TVH 22 Hackathon as a first-year Computer Science student at Tshwane University of Technology, gaining valuable experience in collaborative coding and problem-solving.',
+      company: 'Limpopo Varsity Hackathon (LVH)',
+      role: '2nd Place',
+      year: 'Oct 2025',
+      type: 'achievement',
+      description: 'Won second place at the Limpopo Varsity Hackathon in Polokwane with a pesticide-control app.',
       responsibilities: [
-        'Collaborated with a team to develop innovative solutions',
-        'Applied programming skills in a competitive hackathon environment',
-        'Demonstrated ability to work under pressure and meet deadlines',
-        'Learned from peers and mentors in a fast-paced setting',
-        'Contributed to team project development'
+        'Built a pesticide-control app using TensorFlow, React + Redux and Firebase',
+        'Worked in a team under tight time constraints',
+        'Presented the solution to judges'
       ],
       skills: [
-        'Problem-solving and critical thinking',
-        'Team collaboration and communication',
-        'Programming languages (JavaScript, Python)',
-        'Time management and project planning',
-        'Basic software development practices'
+        'TensorFlow (AI/ML)',
+        'React + Redux',
+        'Firebase',
+        'Rapid prototyping'
       ],
       achievements: [
-        'Gained first hackathon experience',
-        'Learned collaborative development practices',
-        'Developed foundational programming skills'
+        'Second place overall'
+      ]
+    },
+    {
+      company: 'Telkom 10x Hackathon',
+      role: 'Hacker',
+      year: 'Sep 2025',
+      type: 'experience',
+      description: 'Competed in the Telkom 10x Hackathon in Polokwane.',
+      responsibilities: [
+        'Built MediClinic, a database system to prevent duplicate prescriptions and improve patient safety'
+      ],
+      skills: [
+        'Database design',
+        'Problem-solving',
+        'Rapid prototyping'
+      ],
+      achievements: [
+        'Delivered a working MediClinic prototype'
+      ]
+    },
+    {
+      company: 'NEC XON',
+      role: 'Technical Support Specialist',
+      year: 'Dec 2022 (1 mo.)',
+      type: 'experience',
+      description: 'Installed and maintained retail technology solutions in Midrand, including rails, ESL tags and supporting infrastructure.',
+      responsibilities: [
+        'Installed and maintained rails, ESL tags and supporting infrastructure',
+        'Supported POS systems, led deployments and resolved technical issues'
+      ],
+      skills: [
+        'ESL tag installation',
+        'POS systems',
+        'Technical troubleshooting'
+      ],
+      achievements: [
+        'Led deployments and resolved technical issues'
+      ],
+      references: [
+        {
+          name: 'Joel Phatlane',
+          contact: '078 389 3087'
+        },
+        {
+          name: 'Nico Botha',
+          contact: '072 255 3393'
+        }
+      ]
+    },
+    {
+      company: 'Tshwane Varsity Hackathon (TVH)',
+      role: 'Participant',
+      year: 'Nov 2022',
+      type: 'experience',
+      description: 'First hackathon, as a first-year Computer Science student at Tshwane University of Technology.',
+      responsibilities: [
+        'Developed an early disease-detection system using patient medical records and consultation data from app users'
+      ],
+      skills: [
+        'Data-driven problem solving',
+        'Team collaboration'
+      ],
+      achievements: [
+        'Gained first hackathon experience'
       ]
     }
   ];
 
   const skillCategories = [
-    {
-      category: 'Frontend Development',
-      skills: [
-        { name: 'React.js', level: 85 },
-        { name: 'JavaScript (ES6+)', level: 80 },
-        { name: 'HTML5 & CSS3', level: 90 },
-        { name: 'TypeScript', level: 70 }
-      ]
-    },
-    {
-      category: 'Backend Development',
-      skills: [
-        { name: 'Node.js', level: 75 },
-        { name: 'Express.js', level: 70 },
-        { name: 'MongoDB', level: 65 },
-        { name: 'RESTful APIs', level: 80 }
-      ]
-    },
-    {
-      category: 'Tools & Technologies',
-      skills: [
-        { name: 'Git & GitHub', level: 85 },
-        { name: 'VS Code', level: 90 },
-        { name: 'Firebase', level: 60 },
-        { name: 'Agile/Scrum', level: 75 }
-      ]
-    },
-    {
-      category: 'Academic Skills',
-      skills: [
-        { name: 'Communication for Academic Purposes', level: 52 },
-        { name: 'Computing Fundamentals A', level: 70 },
-        { name: 'Computational Mathematics', level: 77 },
-        { name: 'Life Skills', level: 72 },
-        { name: 'Information Literacy', level: 89 },
-        { name: 'Principles of Programming A', level: 82 },
-        { name: 'Computing Fundamentals B', level: 82 },
-        { name: 'Web Computing', level: 94 },
-        { name: 'Discrete Structures', level: 76 },
-        { name: 'Principles of Programming B', level: 64 },
-        { name: 'Advanced Discrete Structures', level: 62 },
-        { name: 'Computer Architecture and Organisation', level: 52 },
-        { name: 'Database Principles', level: 58 },
-        { name: 'Object Oriented Programming', level: 66 },
-        { name: 'Advanced Object Oriented Programming', level: 69 },
-        { name: 'Operating Systems', level: 77 }
-      ]
-    }
+    { category: 'Frontend', skills: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'React', 'Next.js', 'React Native'] },
+    { category: 'Backend', skills: ['Node.js', 'Express', 'Python', 'Java', 'C/C++'] },
+    { category: 'Databases', skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL', 'PL/SQL'] },
+    { category: 'Architecture & Tools', skills: ['MVC/MVVM', 'REST APIs', 'Git', 'GitHub', 'Postman', 'Linux', 'Agile/Scrum'] },
+    { category: 'Specialized', skills: ['TensorFlow (AI/ML)', 'Firebase', 'Redux', 'Cybersecurity', 'POS Systems', 'Figma (UI/UX)', 'Clean Code'] }
   ];
 
   const featuredProjects = [
     {
-      title: 'Portfolio Website',
-      description: 'A modern, responsive portfolio website built with React and modern CSS.',
-      tech: ['React', 'CSS3', 'Framer Motion'],
+      title: 'AgentMrNMT - AI Forex Trading Dashboard',
+      description: 'Live AI signal dashboard (web and Android) that refreshes trading signals every 30 minutes during market hours.',
+      tech: ['Web App', 'Android', 'Vercel'],
       link: '/projects'
     },
     {
-      title: 'E-commerce Platform',
-      description: 'Full-stack e-commerce solution with payment integration and admin dashboard.',
-      tech: ['React', 'Node.js', 'MongoDB'],
+      title: 'Collaborative Code Review Platform',
+      description: 'A platform for teams to collaborate on reviewing code.',
+      tech: ['TypeScript'],
       link: '/projects'
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative task management application with real-time updates.',
-      tech: ['React', 'Firebase', 'Material-UI'],
+      title: 'Shopping List App & API',
+      description: 'A mobile shopping list app backed by its own REST API.',
+      tech: ['React Native', 'TypeScript', 'Node.js'],
       link: '/projects'
     }
   ];
@@ -285,7 +257,7 @@ const Experience = () => {
               </div>
               <div className="stat-content">
                 <div className="stat-number">
-                  <AnimatedCounter end={15} visible={countersVisible} />
+                  <AnimatedCounter end={19} visible={countersVisible} />
                   <span>+</span>
                 </div>
                 <div className="stat-label">Projects Completed</div>
@@ -425,23 +397,9 @@ const Experience = () => {
                 viewport={{ once: true }}
               >
                 <h4>{category.category}</h4>
-                <div className="skill-bars">
-                  {category.skills.map((skill, skillIndex) => (
-                    <div key={skillIndex} className="skill-bar">
-                      <div className="skill-info">
-                        <span className="skill-name">{skill.name}</span>
-                        <span className="skill-percentage">{skill.level}%</span>
-                      </div>
-                      <div className="progress-bar">
-                        <motion.div
-                          className="progress-fill"
-                          initial={{ width: 0 }}
-                          whileInView={{ width: `${skill.level}%` }}
-                          transition={{ duration: 1, delay: skillIndex * 0.1 }}
-                          viewport={{ once: true }}
-                        ></motion.div>
-                      </div>
-                    </div>
+                <div className="skill-tags">
+                  {category.skills.map((skill) => (
+                    <span key={skill} className="skill-tag">{skill}</span>
                   ))}
                 </div>
               </motion.div>
