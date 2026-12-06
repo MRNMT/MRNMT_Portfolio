@@ -160,6 +160,7 @@ ProjectModal.propTypes = {
     title: PropTypes.string,
     image: PropTypes.string,
     description: PropTypes.string,
+    summary: PropTypes.string,
     techStack: PropTypes.arrayOf(PropTypes.string),
     liveLink: PropTypes.string,
     githubLink: PropTypes.string,

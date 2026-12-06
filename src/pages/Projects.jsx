@@ -57,6 +57,7 @@ const Projects = () => {
     {
       id: 20,
       title: 'LS Luxury Strands',
+      summary: 'Full-stack luxury hair store with AI styling, Yoco payments, order tracking and an admin dashboard.',
       description: 'Full-stack e-commerce store for luxury hair and wigs. Customers can register, build bundles, get AI styling recommendations from Gemini, pay securely through Yoco, receive order emails and track their orders. Includes an admin dashboard for managing orders, shipping, products, promo codes and sales stats.',
       image: placeholderImage('LS Luxury Strands'),
       techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Gemini AI'],
@@ -253,7 +254,7 @@ const Projects = () => {
               )}
               <h3 style={{ color: 'var(--accent, #00d4ff)', marginBottom: '0.5rem' }}>{project.title}</h3>
               <p style={{ color: 'var(--text-secondary, #ccc)', marginBottom: '1rem', lineHeight: 1.5 }}>
-                {project.description}
+                {project.summary || project.description}
               </p>
               <div style={{ marginBottom: '1rem' }}>
                 <h4 style={{ color: 'var(--text-primary, #fff)', margin: '0 0 0.5rem 0', fontSize: '1rem' }}>Tech Stack:</h4>
