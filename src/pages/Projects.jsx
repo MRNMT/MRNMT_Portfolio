@@ -57,7 +57,7 @@ const Projects = () => {
     {
       id: 20,
       title: 'LS Luxury Strands',
-      description: 'An online store for premium luxury hair, wigs and hair products, with a browsable product collection.',
+      description: 'Full-stack e-commerce store for luxury hair and wigs. Customers can register, build bundles, get AI styling recommendations from Gemini, pay securely through Yoco, receive order emails and track their orders. Includes an admin dashboard for managing orders, shipping, products, promo codes and sales stats.',
       image: placeholderImage('LS Luxury Strands'),
       techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Gemini AI'],
       liveLink: 'https://lsluxurystrandside.onrender.com/',
