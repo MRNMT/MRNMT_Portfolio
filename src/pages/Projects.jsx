@@ -28,7 +28,6 @@ const Projects = () => {
       image: placeholderImage('Task Tracker'),
       techStack: ['React', 'Vite', 'JavaScript', 'CSS'],
       liveLink: 'https://task-4-4-starter-tan.vercel.app/',
-      githubLink: 'https://github.com/MRNMT/task-tracker',
     },
     {
       id: 2,
@@ -46,7 +45,6 @@ const Projects = () => {
       image: placeholderImage('Workshop Display'),
       techStack: ['React', 'Vite', 'JavaScript', 'CSS'],
       liveLink: 'https://workshop-object-display-lac.vercel.app/',
-      githubLink: 'https://github.com/MRNMT/workshop-display',
     },
     {
       id: 19,
