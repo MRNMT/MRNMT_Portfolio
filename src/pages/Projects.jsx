@@ -59,7 +59,7 @@ const Projects = () => {
       title: 'LS Luxury Strands',
       description: 'An online store for premium luxury hair, wigs and hair products, with a browsable product collection.',
       image: placeholderImage('LS Luxury Strands'),
-      techStack: ['E-commerce', 'Web App', 'Render'],
+      techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Gemini AI'],
       liveLink: 'https://lsluxurystrandside.onrender.com/',
     },
     {
