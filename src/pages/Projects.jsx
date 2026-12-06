@@ -78,6 +78,7 @@ const Projects = () => {
       description: 'A weather app showing current conditions for searched locations.',
       image: placeholderImage('Weather Application'),
       techStack: ['TypeScript', 'REST APIs'],
+      liveLink: 'https://task-4-weather-application.vercel.app',
       githubLink: 'https://github.com/MRNMT/Task-4-Weather-Application',
     },
     {
