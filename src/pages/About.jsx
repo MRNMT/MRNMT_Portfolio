@@ -37,7 +37,7 @@ const About = () => {
               </p>
               <div className="about-stats">
                 <div className="stat">
-                  <span className="stat-number">19</span>
+                  <span className="stat-number">20</span>
                   <span className="stat-label">Projects Completed</span>
                 </div>
                 <div className="stat">

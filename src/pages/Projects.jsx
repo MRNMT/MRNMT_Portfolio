@@ -55,6 +55,14 @@ const Projects = () => {
       liveLink: 'https://agent-mr-nmt.vercel.app',
     },
     {
+      id: 20,
+      title: 'LS Luxury Strands',
+      description: 'An online store for premium luxury hair, wigs and hair products, with a browsable product collection.',
+      image: placeholderImage('LS Luxury Strands'),
+      techStack: ['E-commerce', 'Web App', 'Render'],
+      liveLink: 'https://lsluxurystrandside.onrender.com/',
+    },
+    {
       id: 4,
       title: 'Collaborative Code Review Platform',
       description: 'A platform for teams to collaborate on reviewing code.',

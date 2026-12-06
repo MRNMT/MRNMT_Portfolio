@@ -257,7 +257,7 @@ const Experience = () => {
               </div>
               <div className="stat-content">
                 <div className="stat-number">
-                  <AnimatedCounter end={19} visible={countersVisible} />
+                  <AnimatedCounter end={20} visible={countersVisible} />
                   <span>+</span>
                 </div>
                 <div className="stat-label">Projects Completed</div>
